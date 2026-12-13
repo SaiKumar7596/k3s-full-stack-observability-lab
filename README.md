@@ -468,6 +468,20 @@ sudo apt update
 sudo apt upgrade -y
 ```
 
+Clone the project repository:
+
+```bash
+git clone https://github.com/SaiKumar7596/k3s-full-stack-observability-lab.git
+
+cd ~/k3s-full-stack-observability-lab
+```
+
+Verify the project files:
+
+```bash
+ls -la
+```
+
 Install common utilities:
 
 ```bash
