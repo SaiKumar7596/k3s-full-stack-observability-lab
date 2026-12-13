@@ -454,28 +454,20 @@ During instance creation:
 5. Configure a security group allowing SSH only from your current public IP.
 6. Launch the instance.
 
-Connect through SSH:
+## Connect through SSH
 
 ```bash
 ssh -i "YOUR_KEY.pem" ubuntu@EC2_PUBLIC_IP
 ```
 
-Update the operating system:
+## Update the operating system
 
 ```bash
 sudo apt update
-
 sudo apt upgrade -y
 ```
 
-
-Verify the project files:
-
-```bash
-ls -la
-```
-
-Install common utilities:
+## Install common utilities
 
 ```bash
 sudo apt install -y \
@@ -488,24 +480,27 @@ sudo apt install -y \
   buildah
 ```
 
-Verify the system:
-
-```bash
-uname -a
-
-free -h
-
-df -h
-
-nproc
-```
-
-Clone the project repository:
+## Clone the project repository
 
 ```bash
 git clone https://github.com/SaiKumar7596/k3s-full-stack-observability-lab.git
 
 cd ~/k3s-full-stack-observability-lab
+```
+
+Verify the project files:
+
+```bash
+ls -la
+```
+
+## Verify the system
+
+```bash
+uname -a
+free -h
+df -h
+nproc
 ```
 
 # 9. K3s Installation and Configuration
