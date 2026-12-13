@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fastapi-observability
+  namespace: observability-demo
+  labels:
+    app: fastapi-observability
+spec:
+  type: ClusterIP
+  selector:
+    app: fastapi-observability
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000
+      protocol: TCP

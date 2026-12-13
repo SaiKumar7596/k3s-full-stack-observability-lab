@@ -1,0 +1,39 @@
+replicas: 1
+
+service:
+  type: ClusterIP
+  port: 80
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 192Mi
+  limits:
+    cpu: 400m
+    memory: 512Mi
+
+persistence:
+  enabled: false
+
+admin:
+  existingSecret: grafana-admin
+
+datasources:
+  datasources.yaml:
+    apiVersion: 1
+    datasources:
+      - name: Prometheus
+        type: prometheus
+        access: proxy
+        url: http://prometheus-server
+        isDefault: true
+
+      - name: Loki
+        type: loki
+        access: proxy
+        url: http://loki:3100
+
+      - name: Tempo
+        type: tempo
+        access: proxy
+        url: http://tempo:3200

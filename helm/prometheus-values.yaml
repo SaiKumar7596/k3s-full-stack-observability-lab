@@ -1,0 +1,43 @@
+alertmanager:
+  enabled: true
+  persistence:
+    enabled: true
+    size: 1Gi
+  resources:
+    requests:
+      cpu: 50m
+      memory: 64Mi
+    limits:
+      cpu: 200m
+      memory: 256Mi
+
+prometheus-pushgateway:
+  enabled: false
+
+kube-state-metrics:
+  enabled: true
+
+prometheus-node-exporter:
+  enabled: true
+
+server:
+  retention: "7d"
+  persistentVolume:
+    enabled: true
+    size: 5Gi
+  resources:
+    requests:
+      cpu: 150m
+      memory: 256Mi
+    limits:
+      cpu: 500m
+      memory: 768Mi
+  service:
+    type: ClusterIP
+
+extraScrapeConfigs: |
+  - job_name: "fastapi-observability"
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - "fastapi-observability.observability-demo.svc.cluster.local:8000"
