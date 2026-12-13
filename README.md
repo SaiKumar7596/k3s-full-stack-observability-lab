@@ -468,13 +468,6 @@ sudo apt update
 sudo apt upgrade -y
 ```
 
-Clone the project repository:
-
-```bash
-git clone https://github.com/SaiKumar7596/k3s-full-stack-observability-lab.git
-
-cd ~/k3s-full-stack-observability-lab
-```
 
 Verify the project files:
 
@@ -505,6 +498,14 @@ free -h
 df -h
 
 nproc
+```
+
+Clone the project repository:
+
+```bash
+git clone https://github.com/SaiKumar7596/k3s-full-stack-observability-lab.git
+
+cd ~/k3s-full-stack-observability-lab
 ```
 
 # 9. K3s Installation and Configuration
