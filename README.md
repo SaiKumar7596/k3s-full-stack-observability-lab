@@ -454,11 +454,31 @@ During instance creation:
 5. Configure a security group allowing SSH only from your current public IP.
 6. Launch the instance.
 
+<img width="975" height="352" alt="image" src="https://github.com/user-attachments/assets/c4b81782-529f-4b0a-a16e-0df6570dfa1d" />
+
+
+<img width="975" height="202" alt="image" src="https://github.com/user-attachments/assets/3de632f6-4c29-442b-9eba-be10b45893cf" />
+
+
+<img width="975" height="424" alt="image" src="https://github.com/user-attachments/assets/566667d4-4846-4703-9847-e45b50ed0a33" />
+
+
+<img width="975" height="177" alt="image" src="https://github.com/user-attachments/assets/0ea27543-13bc-4dca-9309-8836963ea159" />
+
+
+<img width="975" height="215" alt="image" src="https://github.com/user-attachments/assets/3eb90d78-5917-4889-94c3-4de188bcfd1a" />
+
+<img width="975" height="463" alt="image" src="https://github.com/user-attachments/assets/949f98bf-a177-4ae3-9233-c50663cfb08d" />
+
+
 ## Connect through SSH
 
 ```bash
 ssh -i "YOUR_KEY.pem" ubuntu@EC2_PUBLIC_IP
 ```
+
+<img width="975" height="308" alt="image" src="https://github.com/user-attachments/assets/e8e794e3-3f82-4dfe-acc8-c06ef5e6979b" />
+
 
 ## Update the operating system
 
@@ -487,6 +507,12 @@ git clone https://github.com/SaiKumar7596/k3s-full-stack-observability-lab.git
 
 cd ~/k3s-full-stack-observability-lab
 ```
+
+<img width="975" height="196" alt="image" src="https://github.com/user-attachments/assets/5c99eb86-1368-4c5a-9870-ac79df8abf35" />
+
+
+<img width="975" height="147" alt="image" src="https://github.com/user-attachments/assets/d51f72f3-6f95-4031-8025-dbd023aa126b" />
+
 
 Verify the project files:
 
@@ -532,11 +558,17 @@ Verify the service:
 sudo systemctl status k3s
 ```
 
+<img width="975" height="381" alt="image" src="https://github.com/user-attachments/assets/2f5b583e-9108-4e5e-a63f-d14f38d938e2" />
+
+
 Verify the node:
 
 ```bash
 sudo kubectl get nodes -o wide
 ```
+
+<img width="975" height="180" alt="image" src="https://github.com/user-attachments/assets/21069b0a-845f-4966-9881-025efce323ec" />
+
 
 ## 9.3 Configure kubectl
 
@@ -612,6 +644,9 @@ Verify:
 ```bash
 helm version
 ```
+
+<img width="975" height="200" alt="image" src="https://github.com/user-attachments/assets/eefb47be-881a-4948-b4bf-af69cc9a3da8" />
+
 
 ## 10.2 Add Helm Repositories
 
@@ -835,6 +870,9 @@ sudo buildah push \
   docker-archive:/tmp/fastapi-observability.tar:localhost/fastapi-observability:1.0
 ```
 
+<img width="975" height="196" alt="image" src="https://github.com/user-attachments/assets/1b2b9ac2-8b71-4faa-b5d4-27b64a245d3e" />
+
+
 ## 12.4 Import into K3s containerd
 
 Import the image:
@@ -848,6 +886,9 @@ Verify:
 ```bash
 sudo k3s ctr images list | grep fastapi
 ```
+
+<img width="975" height="296" alt="image" src="https://github.com/user-attachments/assets/eefc97ad-d9ad-4a4a-aadf-c83398f6cdb2" />
+
 
 The image is now available to K3s without requiring a remote image registry.
 
@@ -937,6 +978,9 @@ Apply:
 kubectl apply -f k8s/service.yaml
 ```
 
+<img width="975" height="159" alt="image" src="https://github.com/user-attachments/assets/13ded40e-9255-4740-b21d-cf6cad96b93d" />
+
+
 ## 13.4 Verify Application Deployment
 
 ```bash
@@ -954,6 +998,18 @@ The application pod should reach:
 READY   STATUS
 1/1     Running
 ```
+
+<img width="975" height="325" alt="image" src="https://github.com/user-attachments/assets/f2830f44-4383-4b60-a2ce-eebd167d27de" />
+
+
+<img width="975" height="233" alt="image" src="https://github.com/user-attachments/assets/89eb9cef-cb7f-4e85-a586-a3b5c3882ade" />
+
+<img width="975" height="75" alt="image" src="https://github.com/user-attachments/assets/db7c978f-1b68-4d71-9ba8-f96011af6438" />
+
+<img width="975" height="76" alt="image" src="https://github.com/user-attachments/assets/767f6053-dd17-446d-9d55-a97f4e172b80" />
+
+<img width="975" height="197" alt="image" src="https://github.com/user-attachments/assets/0f802bdb-a5ec-46c1-b9b2-a0ae55c26e9d" />
+
 
 Check logs:
 
@@ -1015,6 +1071,8 @@ First create the monitoring namespace:
 ```bash
 kubectl create namespace monitoring
 ```
+<img width="975" height="155" alt="image" src="https://github.com/user-attachments/assets/e6817fe7-956d-4d51-a93a-c7ea0fb8295c" />
+
 
 For a complete fresh installation with Teams integration, create the Teams webhook Secret first as explained in Section 26.
 
@@ -1355,6 +1413,26 @@ Its OTLP gRPC receiver is available at:
 tempo.monitoring.svc.cluster.local:4317
 ```
 
+
+<img width="975" height="258" alt="image" src="https://github.com/user-attachments/assets/4da044ef-24a8-4ea1-b6ab-f488215dd0ad" />
+
+
+<img width="975" height="346" alt="image" src="https://github.com/user-attachments/assets/271453a8-fb42-40ca-897e-e5f573956c82" />
+
+
+<img width="975" height="236" alt="image" src="https://github.com/user-attachments/assets/fb957af0-9ea7-4796-ac56-0b8ffb75a322" />
+
+
+<img width="975" height="278" alt="image" src="https://github.com/user-attachments/assets/25d4c971-b463-4f1c-8a89-bca37e7dc966" />
+
+
+<img width="975" height="335" alt="image" src="https://github.com/user-attachments/assets/55efb860-b876-4520-8910-eeac8814ef1c" />
+
+
+<img width="975" height="124" alt="image" src="https://github.com/user-attachments/assets/7fcd94ed-6620-4425-840c-67392aa0e391" />
+
+
+
 # 19. Grafana Setup
 
 ## 19.1 Purpose
@@ -1423,6 +1501,9 @@ helm upgrade --install grafana grafana/grafana \
   --wait --timeout 5m
 ```
 
+<img width="975" height="402" alt="image" src="https://github.com/user-attachments/assets/ee7f2758-008e-4c93-b023-e905d661907a" />
+
+
 ## 19.5 Verify Grafana
 
 ```bash
@@ -1432,6 +1513,9 @@ kubectl get svc grafana -n monitoring
 ```
 
 Grafana should be Running.
+
+<img width="975" height="226" alt="image" src="https://github.com/user-attachments/assets/d8b3b75c-73c9-4f35-a6b2-6cd22aca9989" />
+
 
 # 20. Grafana Access Through SSH Tunneling
 
@@ -1451,6 +1535,9 @@ On the EC2 terminal:
 kubectl port-forward -n monitoring \
   svc/grafana 3000:80 --address 127.0.0.1
 ```
+
+<img width="975" height="122" alt="image" src="https://github.com/user-attachments/assets/7b3b9947-378d-4b85-a53d-a5e220f93fb7" />
+
 
 Keep this terminal running.
 
@@ -1473,12 +1560,18 @@ Open the browser:
 http://localhost:3000
 ```
 
+<img width="975" height="450" alt="image" src="https://github.com/user-attachments/assets/fa3355d3-a65e-4e0b-ae2b-c9fa054f3e81" />
+
+
 Credentials:
 
 ```text
 Username: admin
 Password: The password created in Section 19
 ```
+
+<img width="975" height="434" alt="image" src="https://github.com/user-attachments/assets/986ee583-4c93-477a-88de-5926852422e0" />
+
 
 ## 20.5 Verify Datasources
 
@@ -1494,6 +1587,9 @@ In Grafana:
 All three datasources should be accessible.
 
 ---
+
+<img width="975" height="368" alt="image" src="https://github.com/user-attachments/assets/1539ca04-3eda-4c99-8c51-fa752486eae3" />
+
 
 # 21. End-to-End Metrics Verification
 
@@ -1560,9 +1656,10 @@ The application metrics should be available in Prometheus.
 
 **Expected result:** Application request counters and duration metrics should be visible.
 
-[SCREENSHOT PLACEHOLDER: Prometheus application metrics]
+<img width="975" height="410" alt="image" src="https://github.com/user-attachments/assets/a67bb4c9-daec-4baf-8157-dcf2129f6d95" />
 
-[SCREENSHOT PLACEHOLDER: Grafana Explore showing Prometheus metrics]
+<img width="975" height="495" alt="image" src="https://github.com/user-attachments/assets/58b03864-2833-4364-92f0-5fe0cda3f6ef" />
+
 
 # 22. End-to-End Logs Verification
 
@@ -1662,7 +1759,11 @@ The FastAPI JSON logs should appear.
 
 Use the actual labels returned by Loki when writing LogQL queries.
 
-[SCREENSHOT PLACEHOLDER: Grafana Explore showing FastAPI logs]
+<img width="975" height="442" alt="image" src="https://github.com/user-attachments/assets/a27edde9-f099-488c-bf24-4cfcdd128a71" />
+
+
+<img width="975" height="450" alt="image" src="https://github.com/user-attachments/assets/58ba5a9b-453a-4b28-b4a0-877541c67f2b" />
+
 
 # 23. End-to-End Distributed Tracing Verification
 
@@ -1760,9 +1861,12 @@ Verify:
 
 **Expected result:** Traces generated by the FastAPI application should appear in Tempo through the OpenTelemetry Collector.
 
-[SCREENSHOT PLACEHOLDER: Grafana Tempo service search]
 
-[SCREENSHOT PLACEHOLDER: Distributed trace showing spans]
+<img width="975" height="439" alt="image" src="https://github.com/user-attachments/assets/f0003a97-e14f-46e8-9290-a382a0cbc28c" />
+
+<img width="975" height="441" alt="image" src="https://github.com/user-attachments/assets/8cbfc279-45b4-4278-8168-d6193fcddda7" />
+
+
 
 # 24. Metrics, Logs, and Traces Correlation
 
@@ -1910,6 +2014,12 @@ The channel is:
 ```text
 alerts
 ```
+
+<img width="975" height="300" alt="image" src="https://github.com/user-attachments/assets/f10cb427-5b8e-4cce-bb19-af3aa4183f42" />
+
+
+<img width="975" height="568" alt="image" src="https://github.com/user-attachments/assets/1fdd1c52-71f2-473f-ad40-eb28397f4e43" />
+
 
 ## 26.3 Create a Teams Workflow Webhook
 
@@ -2070,6 +2180,9 @@ kubectl port-forward -n monitoring \
   svc/prometheus-server 9090:80 --address 127.0.0.1
 ```
 
+<img width="975" height="195" alt="image" src="https://github.com/user-attachments/assets/157a26e5-ed02-4b97-a43b-2839eecda11d" />
+
+
 In another terminal:
 
 ```bash
@@ -2180,6 +2293,7 @@ Annotations:
 - summary = FastAPI application is returning HTTP 500 errors
 ```
 
+
 This confirms the end-to-end alert notification path:
 
 ```text
@@ -2203,13 +2317,13 @@ Microsoft Teams Channel
 
 **Actual implementation result:** The `FastAPIHighErrorRate` firing notification was successfully received in the Microsoft Teams channel.
 
-[SCREENSHOT PLACEHOLDER: Prometheus firing alert]
-
-[SCREENSHOT PLACEHOLDER: Alertmanager alert status]
-
-[SCREENSHOT PLACEHOLDER: Microsoft Teams firing notification]
-
 ---
+
+<img width="975" height="596" alt="image" src="https://github.com/user-attachments/assets/0654af6d-6691-4ae8-934e-876544b4e0a2" />
+
+
+<img width="975" height="351" alt="image" src="https://github.com/user-attachments/assets/7f8cb1ab-cc4a-48d7-b766-f9ba2b0c5211" />
+
 
 # 28. Troubleshooting and Lessons Learned
 
